@@ -1,7 +1,7 @@
 import React from 'react';
 import './InputFile.css';
 
-const InputFile = ({inputId, fileType, onInputChange, spanRef, inputDescription}) => {
+const InputFile = ({inputId, fileType, onInputChange, spanRef, inputDescription = ''}) => {
   return(
     <div className="input-file">
       <div className="input-description">{inputDescription}</div>
@@ -17,10 +17,6 @@ const InputFile = ({inputId, fileType, onInputChange, spanRef, inputDescription}
       </div>
     </div>
   );
-}
-
-InputFile.defaultProps = {
-  inputDescription: ''
 }
 
 export default InputFile;
