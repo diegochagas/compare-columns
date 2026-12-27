@@ -18,7 +18,6 @@ and are not sent anywhere.
   rows as the first.
 - Values are split at every comma: a quoted value with a comma inside is not supported.
 - Lines of 12 characters or fewer are treated as empty and skipped.
-- The first row after the column names is currently not compared.
 
 ## Run it locally
 

@@ -67,7 +67,8 @@ class App extends Component {
     const rows = splitedBrokenLine.filter((row, index) => index >= 1 && row.length > sizeWithOnlyCommas);
     let clientList = {};
     let clients = [];
-    for(let i = 1; i < rows.length; i++){
+    // rows no longer has the column names (filtered out above), so it starts at 0
+    for(let i = 0; i < rows.length; i++){
       clientList = {};
       let items = rows[i].split(',');
       for(let j = 0; j < items.length; j++){
